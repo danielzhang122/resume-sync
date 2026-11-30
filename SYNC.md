@@ -86,7 +86,9 @@ Never dismiss the website as "cosmetic" without going through these lines.
 
 ### 1. Load state
 - `repos` in `sync-state.json` maps each watched repo to the last commit already reviewed.
-- If a repo isn't cloned, clone it beside this one: `git clone https://github.com/danielzhang122/<repo>`.
+- If a repo isn't cloned, clone it beside this one: `git clone https://github.com/<owner>/<repo>`,
+  where `<owner>` is the repo's entry in `owners` in `sync-state.json` (repos moved to an organization),
+  or `danielzhang122` if it has none.
   For a new repo, review its whole content.
 - `resume-sync` (this repo) is watched: its README, `docs/`, `scripts/` and workflow describe this pipeline,
   which is one of Daniel's projects. Check that the website's description of it still matches and

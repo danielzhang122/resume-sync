@@ -26,6 +26,9 @@
     "sbwrs-label-tracker": "2055a0aa03dcfb9e8503f31833f32e0745d94885",
     "notes": "584956b4c6b597479e7c24dc174e64e0a3a73949"
   },
+  "owners": {
+    "sbwrs-label-tracker": "sbwrslabels"
+  },
   "exclude_paths": {
     "resume-sync": [
       "resume.tex",
