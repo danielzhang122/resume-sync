@@ -58,6 +58,11 @@
   ],
   "declined": [
     {
+      "pr": null,
+      "change": "Add Simulink Onramp to the résumé (Skills or anywhere else)",
+      "closed": "2026-12-07"
+    },
+    {
       "pr": 11,
       "change": "Add subtitle-sync, archive Pacemaker",
       "closed": "2026-11-07"
