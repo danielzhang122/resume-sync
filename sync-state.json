@@ -1,5 +1,5 @@
 {
-  "last_run": "2026-11-30",
+  "last_run": "2026-12-07",
   "config": {
     "github_user": "danielzhang122",
     "resume_repo": "resume-sync",
@@ -16,11 +16,11 @@
     "wage-tracker": "3e4d3f71c4ff8c72fb4438ef5a94b44e034c45d7",
     "ChatGeePeeTee": "48c76284b5dd38dba51f11642da158229b295d49",
     "junk-drawer": "cc9928c478eafb97193a6c269c466fa07d78c87b",
-    "danielzhang122": "5b01bb3df597a47e6d95487834d7dcef71b465c2",
+    "danielzhang122": "4b1eed55839e32bb11a5f2e58b14af512ec1092a",
     "subtitle-sync": "6de65c0f1d499db847f176a3a84e0470be87f369",
     "subtitle-sync-server": "702255fe67240bd945e2fca7f8a91e5a0950af1c",
     "daniel-lm": "656dbafa3acd6ad9ad8281852aa35c480fd0c583",
-    "pdf-liberator": "f9e1ae49e4b8d68213402e4b89e1cb81f3a564f2",
+    "pdf-liberator": "b749cbef21622d6c9661841529970def83d30ede",
     "candu-anatomy": "6d6b75838f589688d0cd58ade8df275c16c29f9c",
     "radioisotope-workshop": "2441909dd29ec905e7378ffeebfcfee1fe59b3df",
     "sbwrs-label-tracker": "7a49c92448e00e8107306567b336243afe5212b3",
@@ -30,7 +30,8 @@
     "cli-anything-discord": "9bb2e717c8261881243fe4112094319d1cb67c87",
     "cli-anything-edge": "a083fc6a9c0f248ce077ae15c9c043ab1d1243dc",
     "daniel-lm-public-review": "5d4016da463c93127fd8e1eecaa8f774d4b337ba",
-    "ringterm": "01b71524095cb5c6e06d61e3ca1a294ac52651f8"
+    "ringterm": "01b71524095cb5c6e06d61e3ca1a294ac52651f8",
+    "job-apply": "b0b9b02fffd455e2c6c62ef319dc0b6df903ee17"
   },
   "owners": {
     "sbwrs-label-tracker": "sbwrslabels"
@@ -70,6 +71,11 @@
       "pr": 1,
       "change": "Correct quadruped bullets",
       "closed": "2026-11-01"
+    },
+    {
+      "pr": 29,
+      "change": "Add JavaScript to Skills",
+      "closed": "2026-11-30"
     }
   ],
   "links": {
